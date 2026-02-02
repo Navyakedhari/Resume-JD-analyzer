@@ -1,0 +1,249 @@
+==========================================
+SAMPLE RESUMES FOR TESTING
+==========================================
+
+==========================================
+SAMPLE RESUME 1: Low-Skilled Candidate
+==========================================
+John Doe
+Email: john.doe@email.com
+Phone: (555) 123-4567
+
+OBJECTIVE
+Looking for an entry-level position where I can utilize my computer skills and learn new technologies.
+
+EDUCATION
+High School Diploma - 2022
+Local High School
+
+SKILLS
+• Microsoft Office (Word, Excel, PowerPoint)
+• Basic computer knowledge
+• Internet browsing
+• Email communication
+• Typing speed: 45 WPM
+
+EXPERIENCE
+Cashier - Local Store (2021-2022)
+• Handled customer transactions
+• Used cash register system
+• Assisted customers with inquiries
+
+Volunteer - Community Center (2020-2021)
+• Helped with administrative tasks
+• Organized events and activities
+• Answered phone calls
+
+==========================================
+SAMPLE RESUME 2: Medium-Skilled Candidate
+==========================================
+Jane Smith
+Email: jane.smith@email.com
+Phone: (555) 987-6543
+
+SUMMARY
+Web developer with 3 years of experience building responsive websites and web applications. Proficient in modern JavaScript frameworks and database management.
+
+EDUCATION
+Bachelor of Science in Computer Science - 2020
+State University
+
+SKILLS
+• HTML5, CSS3, JavaScript (ES6+)
+• React.js
+• Node.js
+• Express.js
+• MongoDB
+• MySQL
+• Git and GitHub
+• REST API development
+• Responsive design
+• Bootstrap
+• VS Code
+
+EXPERIENCE
+Frontend Developer - Tech Company (2020-Present)
+• Developed responsive web applications using React
+• Created REST APIs using Node.js and Express
+• Designed and implemented database schemas
+• Collaborated with backend team on API integration
+• Participated in code reviews and agile meetings
+• Optimized application performance and loading times
+
+Web Development Intern - Startup (2019-2020)
+• Built landing pages and marketing websites
+• Assisted senior developers with feature implementation
+• Learned modern web development practices
+• Fixed bugs and implemented small features
+
+PROJECTS
+E-commerce Website (Personal Project)
+• Built full-stack e-commerce site with React and Node.js
+• Implemented user authentication and payment processing
+• Designed responsive UI with Bootstrap
+• Deployed application on cloud platform
+
+Task Management App (Team Project)
+• Developed task management application with real-time updates
+• Implemented drag-and-drop functionality
+• Created RESTful APIs for data management
+• Used Git for version control and collaboration
+
+==========================================
+SAMPLE RESUME 3: High-Skilled Python Developer
+==========================================
+Mike Johnson
+Email: mike.johnson@email.com
+Phone: (555) 456-7890
+
+SUMMARY
+Senior Python Developer with 7 years of experience building scalable web applications and APIs. Expert in Django framework, cloud technologies, and microservices architecture.
+
+EDUCATION
+Master of Science in Computer Science - 2016
+Tech University
+
+SKILLS
+• Python (7+ years)
+• Django, Flask, FastAPI
+• PostgreSQL, MySQL, Redis
+• AWS (EC2, S3, Lambda, RDS)
+• Docker, Kubernetes
+• REST API development
+• Microservices architecture
+• Git, GitHub, GitLab
+• CI/CD pipelines (Jenkins, GitLab CI)
+• Agile/Scrum methodology
+• Linux/Unix systems
+• MongoDB, Elasticsearch
+• Testing (pytest, unittest)
+
+EXPERIENCE
+Senior Python Developer - FinTech Company (2018-Present)
+• Lead development of microservices-based trading platform
+• Designed and implemented RESTful APIs serving 1M+ requests daily
+• Optimized database queries reducing response time by 60%
+• Deployed applications on AWS using Docker and Kubernetes
+• Implemented CI/CD pipelines reducing deployment time by 80%
+• Mentored junior developers and conducted code reviews
+• Collaborated with product team to define technical requirements
+
+Python Developer - E-commerce Company (2016-2018)
+• Developed and maintained Django-based e-commerce platform
+• Integrated payment gateways and third-party APIs
+• Implemented caching strategies improving performance by 40%
+• Managed PostgreSQL databases with millions of records
+• Participated in agile development process
+• Wrote unit tests achieving 85% code coverage
+
+Software Engineer Intern - Tech Startup (2015-2016)
+• Assisted in development of Python web applications
+• Learned Django framework and best practices
+• Fixed bugs and implemented minor features
+• Gained experience with Git and version control
+
+PROJECTS
+Real-time Analytics Dashboard (Personal Project)
+• Built real-time data analytics dashboard using Django and WebSocket
+• Integrated multiple data sources and visualization libraries
+• Deployed on AWS with auto-scaling configuration
+• Implemented user authentication and role-based access control
+
+API Gateway Service (Open Source)
+• Developed lightweight API gateway with rate limiting
+• Implemented authentication and authorization middleware
+• Used Docker for containerization and deployment
+• Contributed to open-source community with documentation
+
+==========================================
+SAMPLE RESUME 4: DevOps Engineer
+==========================================
+Sarah Wilson
+Email: sarah.wilson@email.com
+Phone: (555) 234-5678
+
+SUMMARY
+DevOps Engineer with 5 years of experience in cloud infrastructure, automation, and CI/CD pipelines. Proficient in AWS, containerization, and infrastructure as code.
+
+EDUCATION
+Bachelor of Science in Information Technology - 2017
+Technical College
+
+SKILLS
+• AWS (EC2, S3, Lambda, RDS, CloudFormation)
+• Docker, Kubernetes
+• Jenkins, GitLab CI
+• Terraform, Ansible
+• Linux/Unix systems administration
+• Bash scripting, Python
+• Monitoring tools (Prometheus, Grafana)
+• Network security
+• Git version control
+• Agile methodologies
+• Nginx, Apache
+• MongoDB, PostgreSQL
+
+EXPERIENCE
+DevOps Engineer - Cloud Company (2019-Present)
+• Designed and implemented CI/CD pipelines using Jenkins and GitLab CI
+• Managed AWS infrastructure serving 10M+ users monthly
+• Automated deployment processes reducing manual work by 90%
+• Implemented monitoring and alerting systems
+• Managed Docker containers and Kubernetes clusters
+• Wrote infrastructure as code using Terraform
+• Ensured security compliance and best practices
+
+Systems Administrator - Manufacturing Company (2017-2019)
+• Managed on-premise servers and network infrastructure
+• Implemented backup and disaster recovery solutions
+• Automated routine tasks using shell scripts
+• Provided technical support to development teams
+• Maintained Windows and Linux servers
+• Implemented security policies and procedures
+
+PROJECTS
+Home Lab Automation (Personal Project)
+• Built home automation system using Docker and Raspberry Pi
+• Implemented monitoring and logging with Prometheus
+• Created automated backup and update scripts
+• Used Ansible for configuration management
+
+Kubernetes Deployment Scripts (Open Source)
+• Developed reusable Kubernetes deployment templates
+• Implemented Helm charts for complex applications
+• Created documentation and best practices guide
+• Contributed to DevOps community through blog posts
+
+==========================================
+TESTING SCENARIOS:
+==========================================
+
+SCENARIO 1: Perfect Match Test
+- Use Sample Resume 3 (High-Skilled Python Developer)
+- Use Sample JD 1 (Senior Python Developer)
+- Expected Score: 85-95% (A grade)
+- Should show excellent skill alignment
+
+SCENARIO 2: Poor Match Test
+- Use Sample Resume 1 (Low-Skilled Candidate)
+- Use Sample JD 1 (Senior Python Developer)
+- Expected Score: 10-25% (F grade)
+- Should show most skills missing
+
+SCENARIO 3: Partial Match Test
+- Use Sample Resume 2 (Medium-Skilled Candidate)
+- Use Sample JD 3 (Full Stack Developer)
+- Expected Score: 60-75% (B grade)
+- Should show some matched skills
+
+SCENARIO 4: Cross-Domain Test
+- Use Sample Resume 3 (Python Developer)
+- Use Sample JD 4 (DevOps Engineer)
+- Expected Score: 30-50% (D-C grade)
+- Should show some overlapping skills but different domains
+
+SCENARIO 5: Entry Level Test
+- Use Sample Resume 1 (Low-Skilled Candidate)
+- Use Sample JD 2 (Entry-Level Frontend)
+- Expected Score: 40-60% (C-D grade)
+- Should show reasonable match for entry level

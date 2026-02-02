@@ -1,0 +1,240 @@
+==========================================
+SAMPLE JOB DESCRIPTIONS FOR TESTING
+==========================================
+
+==========================================
+SAMPLE 1: Senior Python Developer (High Skills)
+==========================================
+Job Title: Senior Python Developer
+Location: San Francisco, CA
+Experience: 5-10 years
+
+We are looking for a Senior Python Developer to join our growing team. The ideal candidate will have extensive experience with Python web development and cloud technologies.
+
+Required Skills:
+• Python (5+ years)
+• Django or Flask framework
+• PostgreSQL or MySQL databases
+• AWS cloud services (EC2, S3, Lambda)
+• Docker and Kubernetes
+• REST API development
+• Microservices architecture
+• Git version control
+• CI/CD pipelines
+• Agile/Scrum methodology
+
+Education:
+• Bachelor's degree in Computer Science or related field
+• Master's degree preferred
+
+Responsibilities:
+• Design and develop scalable Python applications
+• Lead development of microservices architecture
+• Implement RESTful APIs and web services
+• Optimize database performance and queries
+• Deploy and manage applications on AWS
+• Mentor junior developers
+• Participate in code reviews and architectural decisions
+
+Requirements:
+• 5+ years of professional Python development experience
+• Strong experience with Django or Flask
+• Experience with cloud platforms (AWS preferred)
+• Knowledge of containerization technologies
+• Excellent problem-solving skills
+• Strong communication and leadership abilities
+
+==========================================
+SAMPLE 2: Entry-Level Frontend Developer (Low Skills)
+==========================================
+Job Title: Junior Frontend Developer
+Location: Remote
+Experience: 0-2 years
+
+We are seeking an enthusiastic Junior Frontend Developer to join our team. This is a great opportunity for someone starting their career in web development.
+
+Required Skills:
+• HTML5 and CSS3
+• JavaScript (ES6+)
+• React or Vue.js framework
+• Basic understanding of responsive design
+• Git version control
+• Good communication skills
+
+Education:
+• High school diploma or equivalent
+• Some coding bootcamp or online courses preferred
+
+Responsibilities:
+• Develop user interfaces using React
+• Implement responsive web designs
+• Work with senior developers on features
+• Learn and apply best practices
+• Participate in team meetings and planning
+
+Requirements:
+• 0-2 years of web development experience
+• Basic knowledge of HTML, CSS, JavaScript
+• Eagerness to learn and grow
+• Good team player attitude
+• Portfolio of small projects preferred
+
+==========================================
+SAMPLE 3: Full Stack Developer (Medium Skills)
+==========================================
+Job Title: Mid-Level Full Stack Developer
+Location: New York, NY
+Experience: 3-5 years
+
+We are looking for a Full Stack Developer with experience in both frontend and backend technologies.
+
+Required Skills:
+• JavaScript/TypeScript
+• Node.js and Express.js
+• React or Angular
+• MongoDB or PostgreSQL
+• REST API development
+• Git and GitHub
+• Basic cloud knowledge (AWS or Azure)
+• HTML/CSS
+• Testing frameworks (Jest, Mocha)
+
+Education:
+• Bachelor's degree in Computer Science or related field
+• Equivalent experience considered
+
+Responsibilities:
+• Develop full-stack web applications
+• Design and implement REST APIs
+• Create responsive user interfaces
+• Write clean, maintainable code
+• Collaborate with cross-functional teams
+• Participate in code reviews
+
+Requirements:
+• 3-5 years of full-stack development experience
+• Proficiency in JavaScript and Node.js
+• Experience with modern frontend frameworks
+• Database design and management skills
+• Understanding of software development best practices
+
+==========================================
+SAMPLE 4: DevOps Engineer (Specialized Skills)
+==========================================
+Job Title: DevOps Engineer
+Location: Austin, TX
+Experience: 4-7 years
+
+We are seeking a DevOps Engineer to help build and maintain our cloud infrastructure and deployment pipelines.
+
+Required Skills:
+• AWS or Azure cloud platforms
+• Docker and Kubernetes
+• CI/CD tools (Jenkins, GitLab CI)
+• Infrastructure as Code (Terraform)
+• Linux/Unix systems administration
+• Scripting (Bash, Python)
+• Monitoring and logging tools
+• Network security fundamentals
+• Git version control
+• Agile methodologies
+
+Education:
+• Bachelor's degree in Computer Science or IT
+• Relevant certifications (AWS, Docker, Kubernetes) preferred
+
+Responsibilities:
+• Design and implement CI/CD pipelines
+• Manage cloud infrastructure on AWS
+• Automate deployment processes
+• Monitor system performance and security
+• Troubleshoot production issues
+• Collaborate with development teams
+
+Requirements:
+• 4+ years of DevOps experience
+• Strong cloud platform knowledge
+• Experience with containerization
+• Scripting and automation skills
+• Problem-solving mindset
+
+==========================================
+SAMPLE 5: Data Scientist (Advanced Skills)
+==========================================
+Job Title: Senior Data Scientist
+Location: Boston, MA
+Experience: 5-8 years
+
+We are looking for a Senior Data Scientist to lead our machine learning initiatives and data analysis projects.
+
+Required Skills:
+• Python (pandas, numpy, scikit-learn)
+• Machine Learning frameworks (TensorFlow, PyTorch)
+• SQL and database querying
+• Statistics and probability
+• Data visualization (Tableau, Power BI)
+• Big data technologies (Spark, Hadoop)
+• Deep learning and neural networks
+• Research and analytical skills
+• Communication and presentation skills
+
+Education:
+• Master's degree in Data Science, Computer Science, or related field
+• PhD preferred
+
+Responsibilities:
+• Develop machine learning models
+• Analyze large datasets and extract insights
+• Create data visualizations and reports
+• Lead data science projects
+• Collaborate with business stakeholders
+• Stay current with ML research and trends
+
+Requirements:
+• 5+ years of data science experience
+• Strong programming skills in Python
+• Expertise in machine learning algorithms
+• Experience with big data technologies
+• Advanced degree in relevant field
+
+==========================================
+TESTING INSTRUCTIONS:
+==========================================
+
+1. TEST WITH LOW-SKILLED RESUME:
+   - Use Sample JD 2 (Entry-Level Frontend)
+   - Upload a resume with basic skills like "MS Office, basic computer knowledge"
+   - Expected Score: 20-40% (D-F grade)
+   - Should show many missing skills
+
+2. TEST WITH MEDIUM-SKILLED RESUME:
+   - Use Sample JD 3 (Full Stack Developer)
+   - Upload a resume with some matching skills like "JavaScript, basic React, HTML, CSS"
+   - Expected Score: 50-70% (C grade)
+   - Should show some matched and some missing skills
+
+3. TEST WITH HIGH-SKILLED RESUME:
+   - Use Sample JD 1 (Senior Python Developer)
+   - Upload a resume with relevant skills like "Python, Django, PostgreSQL, AWS, Docker"
+   - Expected Score: 75-90% (A grade)
+   - Should show most skills matched
+
+4. TEST WITH SPECIALIZED SKILLS:
+   - Use Sample JD 4 (DevOps Engineer)
+   - Upload a resume with some DevOps skills like "Docker, AWS, Linux, Git"
+   - Expected Score: 40-60% (C-D grade)
+   - Should show specific missing DevOps skills
+
+5. TEST WITH ADVANCED SKILLS:
+   - Use Sample JD 5 (Data Scientist)
+   - Upload a resume with data science skills like "Python, SQL, Machine Learning"
+   - Expected Score: 60-80% (B-A grade)
+   - Should show advanced skill matching
+
+KEY THINGS TO VERIFY:
+- No more false 100% scores
+- Accurate skill extraction
+- Proper missing skills identification
+- Realistic score ranges
+- Meaningful recommendations
+- Grade-based evaluation

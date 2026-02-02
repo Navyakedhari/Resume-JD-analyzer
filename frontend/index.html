@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume-JD Analyzer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">Resume-JD Analyzer</h1>
+      <p class="subtitle">Analyze your resume against job descriptions</p>
+    </header>
+
+    <main class="main-content">
+      <section class="input-section">
+        <div class="input-group">
+          <label for="jd" class="input-label">Job Description</label>
+          <div class="input-textarea-wrapper">
+            <textarea 
+              id="jd" 
+              class="input-textarea" 
+              placeholder="Paste the complete job description here..."
+              rows="8"
+              maxlength="5000"
+            ></textarea>
+            <div class="char-counter">
+              <span id="charCount">0</span> / 5000
+            </div>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label for="resume" class="input-label">Upload Resume</label>
+          <div class="file-upload">
+            <input type="file" id="resume" class="file-input" accept=".pdf,.doc,.docx,.txt" onchange="handleFileSelect(this)">
+            <label for="resume" class="file-label" id="fileLabel">
+              <span class="file-icon">📄</span>
+              <span class="file-text">Choose file or drag and drop</span>
+              <span class="file-hint">PDF, DOC, DOCX, TXT (Max 10MB)</span>
+            </label>
+          </div>
+          <div id="fileInfo" class="file-info" style="display: none;">
+            <div class="file-details">
+              <span class="file-name" id="fileName"></span>
+              <span class="file-size" id="fileSize"></span>
+            </div>
+            <button class="remove-file-btn" onclick="removeFile()">✕</button>
+          </div>
+        </div>
+
+        <button onclick="analyze()" class="analyze-btn" id="analyzeBtn">
+          <span class="btn-text">Analyze Resume</span>
+          <span class="btn-loader" style="display: none;">Analyzing...</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Modal Overlay for Results -->
+    <div class="modal-overlay" id="modalOverlay">
+      <section class="results-section" id="resultsSection">
+        <button class="close-modal" onclick="closeModal()">×</button>
+        <h2 class="results-title">Analysis Results</h2>
+        
+        <div class="results-grid">
+          <div class="result-card">
+            <h3 class="card-title">Match Score</h3>
+            <div class="match-score-container">
+              <div class="score-circle">
+                <span id="matchScore">0%</span>
+              </div>
+              <div class="score-details">
+                <div class="grade-info">
+                  <span id="scoreGrade" class="grade-text">-</span>
+                  <span id="scoreInterpretation" class="interpretation-text">-</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3 class="card-title">Match Summary</h3>
+            <div id="matchSummary" class="match-summary" style="display: none;">
+              Analyzing your resume against the job description...
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3 class="card-title">Score Breakdown</h3>
+            <div id="scoreBreakdown" class="score-breakdown">
+              <div class="no-data">Analyze your resume to see detailed scoring</div>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3 class="card-title">Resume Analysis</h3>
+            <div id="resumeAnalysisDetails" class="analysis-details">
+              <div class="no-data">Upload resume to see analysis</div>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3 class="card-title">Job Requirements</h3>
+            <div id="jdAnalysisDetails" class="analysis-details">
+              <div class="no-data">Analyze job description to see requirements</div>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3 class="card-title">Matching Skills</h3>
+            <div class="skills-list" id="matchedSkills">
+              <span class="no-data">No matching skills found</span>
+            </div>
+          </div>
+
+          <div class="result-card">
+            <h3 class="card-title">Missing Skills</h3>
+            <div class="skills-list" id="missingSkills">
+              <span class="no-data">No missing skills</span>
+            </div>
+          </div>
+
+          <div class="result-card full-width">
+            <h3 class="card-title">Personalized Recommendations</h3>
+            <div class="suggestions-list" id="improvementTips">
+              <span class="no-data">No suggestions available</span>
+            </div>
+          </div>
+
+          <div class="result-card full-width">
+            <h3 class="card-title">AI Resume Rewriter</h3>
+            <div class="rewriter-section">
+              <div class="rewriter-input">
+                <label for="resumeSection" class="rewriter-label">Paste a section of your resume to improve:</label>
+                <textarea id="resumeSection" class="rewriter-textarea" placeholder="Paste a bullet point or section from your resume..." rows="4"></textarea>
+                <button onclick="rewriteResume()" class="rewrite-btn" id="rewriteBtn">
+                  <span class="btn-text">✨ Rewrite with AI</span>
+                  <span class="btn-loader ai-processing-indicator" style="display: none;">Rewriting...</span>
+                </button>
+                <div class="ai-progress-container" id="aiProgressContainer">
+                  <div class="ai-progress-bar" id="aiProgressBar"></div>
+                </div>
+                <div class="ai-status-message" id="aiStatusMessage"></div>
+              </div>
+              <div id="rewriterResult" class="rewriter-result" style="display: none;">
+                <div class="result-comparison">
+                  <div class="original-section">
+                    <h4>Original</h4>
+                    <p id="originalText"></p>
+                  </div>
+                  <div class="rewritten-section">
+                    <h4>AI-Improved Version</h4>
+                    <p id="rewrittenText"></p>
+                    <button onclick="copyRewrittenText()" class="copy-btn">📋 Copy Improved Version</button>
+                  </div>
+                </div>
+                <div class="improvement-summary" id="improvementSummary"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <p> 2024 Resume-JD Analyzer. Built with for job seekers.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
